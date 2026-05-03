@@ -1,0 +1,22 @@
+body {
+    background-color: #f4f7f6;
+}
+
+.signo-card {
+    background: linear-gradient(135deg, #a8c0ff 0%, #3f2b96 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: none;
+}
+
+.signo-card h1 {
+    color: #ffffff !important;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.signo-card p {
+    color: #e0e0e0;
+    font-style: italic;
+}
